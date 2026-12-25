@@ -1,0 +1,11 @@
+{
+ "smoothed": {
+  "max_steer": 1.87,
+  "max_drift": 3.25
+ },
+ "raw": {
+  "max_steer": 7.87,
+  "max_drift": 3.13
+ },
+ "steer_ratio": 4.2
+}

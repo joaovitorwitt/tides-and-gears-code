@@ -1,0 +1,53 @@
+{
+ "grid": 150,
+ "sweep": {
+  "0.40": {
+   "burned_pct": 1.9,
+   "crossed_pct": 0
+  },
+  "0.50": {
+   "burned_pct": 4.0,
+   "crossed_pct": 0
+  },
+  "0.55": {
+   "burned_pct": 8.4,
+   "crossed_pct": 0
+  },
+  "0.58": {
+   "burned_pct": 29.4,
+   "crossed_pct": 22
+  },
+  "0.60": {
+   "burned_pct": 63.9,
+   "crossed_pct": 78
+  },
+  "0.62": {
+   "burned_pct": 85.4,
+   "crossed_pct": 100
+  },
+  "0.65": {
+   "burned_pct": 94.0,
+   "crossed_pct": 100
+  },
+  "0.70": {
+   "burned_pct": 98.0,
+   "crossed_pct": 100
+  },
+  "0.80": {
+   "burned_pct": 99.8,
+   "crossed_pct": 100
+  }
+ },
+ "one_tree": {
+  "start_density": 0.57,
+  "trees_added": 550,
+  "density_at_cross": 0.6,
+  "burned_before_pct": 17.3,
+  "burned_after_pct": 67.5,
+  "tree": [
+   145,
+   15
+  ]
+ },
+ "elsewhere_cross_pct": 0.2
+}
