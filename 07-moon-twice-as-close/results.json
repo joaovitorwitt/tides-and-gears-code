@@ -1,0 +1,26 @@
+{
+ "now": {
+  "distance_km": 384400,
+  "tide_x": 1,
+  "moon_tide_cm": 54,
+  "sun_share_pct": 46.0,
+  "sidereal_days": 27.32,
+  "synodic_days": 29.53,
+  "size_deg": 0.52,
+  "area_x": 1
+ },
+ "twice_as_close": {
+  "distance_km": 192200,
+  "tide_x": 8,
+  "moon_tide_cm": 432,
+  "sun_share_pct": 5.8,
+  "sidereal_days": 9.66,
+  "synodic_days": 9.92,
+  "size_deg": 1.04,
+  "area_x": 4
+ },
+ "roche_fluid_km": 18400.0,
+ "roche_rigid_km": 9500.0,
+ "spring_neap_now": 2.7,
+ "spring_neap_twice": 1.12
+}
