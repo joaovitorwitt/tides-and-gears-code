@@ -1,0 +1,78 @@
+{
+ "toy_router": {
+  "order_shares": 500,
+  "child_shares": 100,
+  "child_order_budget": 10000,
+  "power_peg_2003_children": 5,
+  "power_peg_2003_filled": 500,
+  "power_peg_after_2005_children": 10000,
+  "power_peg_after_2005_filled": 1000000,
+  "stopped_only_by_budget": true,
+  "with_output_check_children": 5,
+  "with_output_check_filled": 500,
+  "eight_servers_children": [
+   5,
+   5,
+   5,
+   5,
+   5,
+   5,
+   5,
+   10000
+  ],
+  "after_uninstall_children": [
+   10000,
+   10000,
+   10000,
+   10000,
+   10000,
+   10000,
+   10000,
+   10000
+  ],
+  "runaway_servers_before": 1,
+  "runaway_servers_after": 8
+ },
+ "sec_numbers": {
+  "parent_orders": 212,
+  "executions": 4000000,
+  "shares": 397000000,
+  "stocks": 154,
+  "minutes": 45,
+  "long_usd": 3500000000.0,
+  "long_stocks": 80,
+  "short_usd": 3150000000.0,
+  "short_stocks": 74,
+  "loss_usd": 460000000.0,
+  "account_33_limit_usd": 2000000.0,
+  "bnet_emails": 97,
+  "first_email": "8:01",
+  "open": "9:30",
+  "servers": 8,
+  "power_peg_last_used": 2003,
+  "counter_moved": 2005,
+  "penalty_usd": 12000000.0
+ },
+ "arithmetic": {
+  "executions_per_second": 1481,
+  "executions_per_minute": 88889,
+  "shares_per_execution": 99.2,
+  "executions_per_parent_order": 18868,
+  "shares_per_parent_order": 1872642,
+  "gross_position_usd": 6650000000.0,
+  "gross_per_minute_usd": 147777778,
+  "gross_per_second_usd": 2462963,
+  "loss_per_minute_usd": 10222222,
+  "seconds_to_33_account_limit": 0.81,
+  "gross_over_33_account_limit": 3325,
+  "minutes_of_emails_before_open": 89,
+  "years_power_peg_unused": 9,
+  "years_since_counter_moved": 7,
+  "penalty_share_of_loss": 0.026,
+  "seconds_to_cap_at_average_rate": {
+   "10 million": 4.1,
+   "100 million": 40.6,
+   "1000 million": 406.0
+  }
+ }
+}

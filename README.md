@@ -13,6 +13,7 @@ The simulations behind the Tides and Gears videos. Why things work, and why they
 | [07-moon-twice-as-close](07-moon-twice-as-close) | What If the Moon Were Twice as Close? |
 | [08-millennium-bridge](08-millennium-bridge) | The Bridge That Wobbled Because People Walked (London, 2000) |
 | [09-running-exit](09-running-exit) | Why Running Makes an Exit Slower |
+| [10-knight-capital](10-knight-capital) | 45 Minutes, $460 Million (Knight Capital) |
 | [11-tide-machine](11-tide-machine) | I Built a Machine That Predicts the Tides |
 | [14-citicorp-center](14-citicorp-center) | The Skyscraper That Could Have Fallen (Citicorp Center, 1978) |
 
