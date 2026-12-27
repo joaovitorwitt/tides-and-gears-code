@@ -1,0 +1,1521 @@
+{
+ "setup": "JPL Horizons 2027-01-01, NASA masses, REBOUND TRACE, dt 4 days; second star in the ecliptic",
+ "sweep_circular_1_sun": {
+  "30": {
+   "apo": {
+    "m2_suns": 1.0,
+    "a_b_au": 30.0,
+    "e_b": 0.0,
+    "years": 100000.0,
+    "start": "apo",
+    "binary_period_years": 116.2,
+    "hw_critical_a_au": 8.22,
+    "survived": [
+     "Mercury",
+     "Venus",
+     "Earth",
+     "Mars",
+     "Jupiter"
+    ],
+    "lost": {
+     "Uranus": {
+      "year": 250,
+      "now_orbits_second_star": true
+     },
+     "Neptune": {
+      "year": 500,
+      "now_orbits_second_star": false
+     },
+     "Saturn": {
+      "year": 1000,
+      "now_orbits_second_star": true
+     }
+    },
+    "survivor_max_e": {
+     "Mercury": 0.208,
+     "Venus": 0.022,
+     "Earth": 0.018,
+     "Mars": 0.094,
+     "Jupiter": 0.085
+    },
+    "survivor_a_range_au": {
+     "Mercury": [
+      0.386,
+      0.388
+     ],
+     "Venus": [
+      0.723,
+      0.723
+     ],
+     "Earth": [
+      0.999,
+      1.0
+     ],
+     "Mars": [
+      1.521,
+      1.523
+     ],
+     "Jupiter": [
+      5.108,
+      5.232
+     ]
+    }
+   },
+   "peri": {
+    "m2_suns": 1.0,
+    "a_b_au": 30.0,
+    "e_b": 0.0,
+    "years": 100000.0,
+    "start": "peri",
+    "binary_period_years": 116.2,
+    "hw_critical_a_au": 8.22,
+    "survived": [
+     "Mercury",
+     "Venus",
+     "Earth",
+     "Mars",
+     "Jupiter"
+    ],
+    "lost": {
+     "Uranus": {
+      "year": 250,
+      "now_orbits_second_star": false
+     },
+     "Neptune": {
+      "year": 250,
+      "now_orbits_second_star": true
+     },
+     "Saturn": {
+      "year": 25750,
+      "now_orbits_second_star": true
+     }
+    },
+    "survivor_max_e": {
+     "Mercury": 0.21,
+     "Venus": 0.035,
+     "Earth": 0.029,
+     "Mars": 0.1,
+     "Jupiter": 0.254
+    },
+    "survivor_a_range_au": {
+     "Mercury": [
+      0.386,
+      0.388
+     ],
+     "Venus": [
+      0.718,
+      0.724
+     ],
+     "Earth": [
+      0.999,
+      1.027
+     ],
+     "Mars": [
+      1.516,
+      1.544
+     ],
+     "Jupiter": [
+      5.207,
+      6.773
+     ]
+    }
+   }
+  },
+  "50": {
+   "apo": {
+    "m2_suns": 1.0,
+    "a_b_au": 50.0,
+    "e_b": 0.0,
+    "years": 100000.0,
+    "start": "apo",
+    "binary_period_years": 250.0,
+    "hw_critical_a_au": 13.7,
+    "survived": [
+     "Mercury",
+     "Venus",
+     "Earth",
+     "Mars",
+     "Jupiter",
+     "Saturn"
+    ],
+    "lost": {
+     "Uranus": {
+      "year": 250,
+      "now_orbits_second_star": true
+     },
+     "Neptune": {
+      "year": 500,
+      "now_orbits_second_star": true
+     }
+    },
+    "survivor_max_e": {
+     "Mercury": 0.207,
+     "Venus": 0.015,
+     "Earth": 0.018,
+     "Mars": 0.1,
+     "Jupiter": 0.056,
+     "Saturn": 0.157
+    },
+    "survivor_a_range_au": {
+     "Mercury": [
+      0.387,
+      0.388
+     ],
+     "Venus": [
+      0.723,
+      0.723
+     ],
+     "Earth": [
+      0.999,
+      1.0
+     ],
+     "Mars": [
+      1.524,
+      1.525
+     ],
+     "Jupiter": [
+      5.18,
+      5.211
+     ],
+     "Saturn": [
+      9.333,
+      9.809
+     ]
+    }
+   },
+   "peri": {
+    "m2_suns": 1.0,
+    "a_b_au": 50.0,
+    "e_b": 0.0,
+    "years": 100000.0,
+    "start": "peri",
+    "binary_period_years": 250.0,
+    "hw_critical_a_au": 13.7,
+    "survived": [
+     "Mercury",
+     "Venus",
+     "Earth",
+     "Mars",
+     "Jupiter",
+     "Saturn"
+    ],
+    "lost": {
+     "Uranus": {
+      "year": 1250,
+      "now_orbits_second_star": false
+     },
+     "Neptune": {
+      "year": 1250,
+      "now_orbits_second_star": true
+     }
+    },
+    "survivor_max_e": {
+     "Mercury": 0.208,
+     "Venus": 0.015,
+     "Earth": 0.017,
+     "Mars": 0.104,
+     "Jupiter": 0.062,
+     "Saturn": 0.117
+    },
+    "survivor_a_range_au": {
+     "Mercury": [
+      0.386,
+      0.388
+     ],
+     "Venus": [
+      0.723,
+      0.724
+     ],
+     "Earth": [
+      1.0,
+      1.0
+     ],
+     "Mars": [
+      1.521,
+      1.524
+     ],
+     "Jupiter": [
+      5.179,
+      5.211
+     ],
+     "Saturn": [
+      9.27,
+      9.651
+     ]
+    }
+   }
+  },
+  "75": {
+   "apo": {
+    "m2_suns": 1.0,
+    "a_b_au": 75.0,
+    "e_b": 0.0,
+    "years": 100000.0,
+    "start": "apo",
+    "binary_period_years": 459.3,
+    "hw_critical_a_au": 20.55,
+    "survived": [
+     "Mercury",
+     "Venus",
+     "Earth",
+     "Mars",
+     "Jupiter",
+     "Saturn"
+    ],
+    "lost": {
+     "Neptune": {
+      "year": 6250,
+      "now_orbits_second_star": true
+     },
+     "Uranus": {
+      "year": 73750,
+      "now_orbits_second_star": true
+     }
+    },
+    "survivor_max_e": {
+     "Mercury": 0.207,
+     "Venus": 0.014,
+     "Earth": 0.017,
+     "Mars": 0.123,
+     "Jupiter": 0.055,
+     "Saturn": 0.085
+    },
+    "survivor_a_range_au": {
+     "Mercury": [
+      0.386,
+      0.388
+     ],
+     "Venus": [
+      0.723,
+      0.723
+     ],
+     "Earth": [
+      1.0,
+      1.0
+     ],
+     "Mars": [
+      1.524,
+      1.524
+     ],
+     "Jupiter": [
+      5.198,
+      5.21
+     ],
+     "Saturn": [
+      9.375,
+      9.603
+     ]
+    }
+   },
+   "peri": {
+    "m2_suns": 1.0,
+    "a_b_au": 75.0,
+    "e_b": 0.0,
+    "years": 100000.0,
+    "start": "peri",
+    "binary_period_years": 459.3,
+    "hw_critical_a_au": 20.55,
+    "survived": [
+     "Mercury",
+     "Venus",
+     "Earth",
+     "Mars",
+     "Jupiter",
+     "Saturn",
+     "Uranus"
+    ],
+    "lost": {
+     "Neptune": {
+      "year": 500,
+      "now_orbits_second_star": true
+     }
+    },
+    "survivor_max_e": {
+     "Mercury": 0.208,
+     "Venus": 0.014,
+     "Earth": 0.017,
+     "Mars": 0.126,
+     "Jupiter": 0.057,
+     "Saturn": 0.082,
+     "Uranus": 0.331
+    },
+    "survivor_a_range_au": {
+     "Mercury": [
+      0.386,
+      0.388
+     ],
+     "Venus": [
+      0.723,
+      0.724
+     ],
+     "Earth": [
+      1.0,
+      1.0
+     ],
+     "Mars": [
+      1.524,
+      1.524
+     ],
+     "Jupiter": [
+      5.198,
+      5.208
+     ],
+     "Saturn": [
+      9.419,
+      9.576
+     ],
+     "Uranus": [
+      18.606,
+      22.173
+     ]
+    }
+   }
+  },
+  "100": {
+   "apo": {
+    "m2_suns": 1.0,
+    "a_b_au": 100.0,
+    "e_b": 0.0,
+    "years": 100000.0,
+    "start": "apo",
+    "binary_period_years": 707.1,
+    "hw_critical_a_au": 27.4,
+    "survived": [
+     "Mercury",
+     "Venus",
+     "Earth",
+     "Mars",
+     "Jupiter",
+     "Saturn",
+     "Uranus"
+    ],
+    "lost": {
+     "Neptune": {
+      "year": 1000,
+      "now_orbits_second_star": true
+     }
+    },
+    "survivor_max_e": {
+     "Mercury": 0.207,
+     "Venus": 0.026,
+     "Earth": 0.028,
+     "Mars": 0.19,
+     "Jupiter": 0.058,
+     "Saturn": 0.082,
+     "Uranus": 0.118
+    },
+    "survivor_a_range_au": {
+     "Mercury": [
+      0.387,
+      0.388
+     ],
+     "Venus": [
+      0.723,
+      0.723
+     ],
+     "Earth": [
+      1.0,
+      1.0
+     ],
+     "Mars": [
+      1.524,
+      1.524
+     ],
+     "Jupiter": [
+      5.2,
+      5.206
+     ],
+     "Saturn": [
+      9.497,
+      9.599
+     ],
+     "Uranus": [
+      18.988,
+      19.827
+     ]
+    }
+   },
+   "peri": {
+    "m2_suns": 1.0,
+    "a_b_au": 100.0,
+    "e_b": 0.0,
+    "years": 100000.0,
+    "start": "peri",
+    "binary_period_years": 707.1,
+    "hw_critical_a_au": 27.4,
+    "survived": [
+     "Mercury",
+     "Venus",
+     "Earth",
+     "Mars",
+     "Jupiter",
+     "Saturn",
+     "Uranus",
+     "Neptune"
+    ],
+    "lost": {},
+    "survivor_max_e": {
+     "Mercury": 0.208,
+     "Venus": 0.027,
+     "Earth": 0.029,
+     "Mars": 0.188,
+     "Jupiter": 0.058,
+     "Saturn": 0.079,
+     "Uranus": 0.095,
+     "Neptune": 0.217
+    },
+    "survivor_a_range_au": {
+     "Mercury": [
+      0.387,
+      0.388
+     ],
+     "Venus": [
+      0.723,
+      0.724
+     ],
+     "Earth": [
+      1.0,
+      1.0
+     ],
+     "Mars": [
+      1.524,
+      1.524
+     ],
+     "Jupiter": [
+      5.2,
+      5.206
+     ],
+     "Saturn": [
+      9.478,
+      9.587
+     ],
+     "Uranus": [
+      19.064,
+      19.899
+     ],
+     "Neptune": [
+      26.274,
+      30.198
+     ]
+    }
+   }
+  },
+  "125": {
+   "apo": {
+    "m2_suns": 1.0,
+    "a_b_au": 125.0,
+    "e_b": 0.0,
+    "years": 100000.0,
+    "start": "apo",
+    "binary_period_years": 988.2,
+    "hw_critical_a_au": 34.25,
+    "survived": [
+     "Mercury",
+     "Venus",
+     "Earth",
+     "Mars",
+     "Jupiter",
+     "Saturn",
+     "Uranus",
+     "Neptune"
+    ],
+    "lost": {},
+    "survivor_max_e": {
+     "Mercury": 0.208,
+     "Venus": 0.026,
+     "Earth": 0.026,
+     "Mars": 0.118,
+     "Jupiter": 0.059,
+     "Saturn": 0.085,
+     "Uranus": 0.086,
+     "Neptune": 0.145
+    },
+    "survivor_a_range_au": {
+     "Mercury": [
+      0.387,
+      0.388
+     ],
+     "Venus": [
+      0.723,
+      0.723
+     ],
+     "Earth": [
+      1.0,
+      1.0
+     ],
+     "Mars": [
+      1.524,
+      1.524
+     ],
+     "Jupiter": [
+      5.201,
+      5.206
+     ],
+     "Saturn": [
+      9.501,
+      9.592
+     ],
+     "Uranus": [
+      19.054,
+      19.54
+     ],
+     "Neptune": [
+      28.61,
+      31.011
+     ]
+    }
+   },
+   "peri": {
+    "m2_suns": 1.0,
+    "a_b_au": 125.0,
+    "e_b": 0.0,
+    "years": 100000.0,
+    "start": "peri",
+    "binary_period_years": 988.2,
+    "hw_critical_a_au": 34.25,
+    "survived": [
+     "Mercury",
+     "Venus",
+     "Earth",
+     "Mars",
+     "Jupiter",
+     "Saturn",
+     "Uranus",
+     "Neptune"
+    ],
+    "lost": {},
+    "survivor_max_e": {
+     "Mercury": 0.208,
+     "Venus": 0.027,
+     "Earth": 0.026,
+     "Mars": 0.118,
+     "Jupiter": 0.059,
+     "Saturn": 0.082,
+     "Uranus": 0.068,
+     "Neptune": 0.088
+    },
+    "survivor_a_range_au": {
+     "Mercury": [
+      0.387,
+      0.388
+     ],
+     "Venus": [
+      0.723,
+      0.723
+     ],
+     "Earth": [
+      1.0,
+      1.0
+     ],
+     "Mars": [
+      1.524,
+      1.524
+     ],
+     "Jupiter": [
+      5.201,
+      5.205
+     ],
+     "Saturn": [
+      9.504,
+      9.594
+     ],
+     "Uranus": [
+      19.094,
+      19.55
+     ],
+     "Neptune": [
+      28.234,
+      30.238
+     ]
+    }
+   }
+  },
+  "150": {
+   "apo": {
+    "m2_suns": 1.0,
+    "a_b_au": 150.0,
+    "e_b": 0.0,
+    "years": 100000.0,
+    "start": "apo",
+    "binary_period_years": 1299.0,
+    "hw_critical_a_au": 41.1,
+    "survived": [
+     "Mercury",
+     "Venus",
+     "Earth",
+     "Mars",
+     "Jupiter",
+     "Saturn",
+     "Uranus",
+     "Neptune"
+    ],
+    "lost": {},
+    "survivor_max_e": {
+     "Mercury": 0.207,
+     "Venus": 0.023,
+     "Earth": 0.018,
+     "Mars": 0.114,
+     "Jupiter": 0.06,
+     "Saturn": 0.088,
+     "Uranus": 0.067,
+     "Neptune": 0.078
+    },
+    "survivor_a_range_au": {
+     "Mercury": [
+      0.387,
+      0.388
+     ],
+     "Venus": [
+      0.723,
+      0.723
+     ],
+     "Earth": [
+      1.0,
+      1.0
+     ],
+     "Mars": [
+      1.524,
+      1.524
+     ],
+     "Jupiter": [
+      5.201,
+      5.205
+     ],
+     "Saturn": [
+      9.508,
+      9.593
+     ],
+     "Uranus": [
+      19.093,
+      19.418
+     ],
+     "Neptune": [
+      29.192,
+      30.565
+     ]
+    }
+   },
+   "peri": {
+    "m2_suns": 1.0,
+    "a_b_au": 150.0,
+    "e_b": 0.0,
+    "years": 100000.0,
+    "start": "peri",
+    "binary_period_years": 1299.0,
+    "hw_critical_a_au": 41.1,
+    "survived": [
+     "Mercury",
+     "Venus",
+     "Earth",
+     "Mars",
+     "Jupiter",
+     "Saturn",
+     "Uranus",
+     "Neptune"
+    ],
+    "lost": {},
+    "survivor_max_e": {
+     "Mercury": 0.208,
+     "Venus": 0.023,
+     "Earth": 0.018,
+     "Mars": 0.113,
+     "Jupiter": 0.06,
+     "Saturn": 0.085,
+     "Uranus": 0.06,
+     "Neptune": 0.049
+    },
+    "survivor_a_range_au": {
+     "Mercury": [
+      0.387,
+      0.388
+     ],
+     "Venus": [
+      0.723,
+      0.723
+     ],
+     "Earth": [
+      1.0,
+      1.0
+     ],
+     "Mars": [
+      1.524,
+      1.524
+     ],
+     "Jupiter": [
+      5.201,
+      5.205
+     ],
+     "Saturn": [
+      9.509,
+      9.592
+     ],
+     "Uranus": [
+      19.111,
+      19.429
+     ],
+     "Neptune": [
+      29.021,
+      30.254
+     ]
+    }
+   }
+  },
+  "200": {
+   "apo": {
+    "m2_suns": 1.0,
+    "a_b_au": 200.0,
+    "e_b": 0.0,
+    "years": 100000.0,
+    "start": "apo",
+    "binary_period_years": 2000.0,
+    "hw_critical_a_au": 54.8,
+    "survived": [
+     "Mercury",
+     "Venus",
+     "Earth",
+     "Mars",
+     "Jupiter",
+     "Saturn",
+     "Uranus",
+     "Neptune"
+    ],
+    "lost": {},
+    "survivor_max_e": {
+     "Mercury": 0.207,
+     "Venus": 0.022,
+     "Earth": 0.017,
+     "Mars": 0.109,
+     "Jupiter": 0.06,
+     "Saturn": 0.086,
+     "Uranus": 0.068,
+     "Neptune": 0.031
+    },
+    "survivor_a_range_au": {
+     "Mercury": [
+      0.387,
+      0.387
+     ],
+     "Venus": [
+      0.723,
+      0.723
+     ],
+     "Earth": [
+      1.0,
+      1.0
+     ],
+     "Mars": [
+      1.524,
+      1.524
+     ],
+     "Jupiter": [
+      5.201,
+      5.205
+     ],
+     "Saturn": [
+      9.511,
+      9.59
+     ],
+     "Uranus": [
+      19.106,
+      19.349
+     ],
+     "Neptune": [
+      29.65,
+      30.319
+     ]
+    }
+   },
+   "peri": {
+    "m2_suns": 1.0,
+    "a_b_au": 200.0,
+    "e_b": 0.0,
+    "years": 100000.0,
+    "start": "peri",
+    "binary_period_years": 2000.0,
+    "hw_critical_a_au": 54.8,
+    "survived": [
+     "Mercury",
+     "Venus",
+     "Earth",
+     "Mars",
+     "Jupiter",
+     "Saturn",
+     "Uranus",
+     "Neptune"
+    ],
+    "lost": {},
+    "survivor_max_e": {
+     "Mercury": 0.207,
+     "Venus": 0.021,
+     "Earth": 0.017,
+     "Mars": 0.109,
+     "Jupiter": 0.06,
+     "Saturn": 0.087,
+     "Uranus": 0.062,
+     "Neptune": 0.032
+    },
+    "survivor_a_range_au": {
+     "Mercury": [
+      0.387,
+      0.387
+     ],
+     "Venus": [
+      0.723,
+      0.723
+     ],
+     "Earth": [
+      1.0,
+      1.0
+     ],
+     "Mars": [
+      1.524,
+      1.524
+     ],
+     "Jupiter": [
+      5.201,
+      5.205
+     ],
+     "Saturn": [
+      9.512,
+      9.591
+     ],
+     "Uranus": [
+      19.103,
+      19.36
+     ],
+     "Neptune": [
+      29.581,
+      30.294
+     ]
+    }
+   }
+  },
+  "300": {
+   "apo": {
+    "m2_suns": 1.0,
+    "a_b_au": 300.0,
+    "e_b": 0.0,
+    "years": 100000.0,
+    "start": "apo",
+    "binary_period_years": 3674.2,
+    "hw_critical_a_au": 82.2,
+    "survived": [
+     "Mercury",
+     "Venus",
+     "Earth",
+     "Mars",
+     "Jupiter",
+     "Saturn",
+     "Uranus",
+     "Neptune"
+    ],
+    "lost": {},
+    "survivor_max_e": {
+     "Mercury": 0.206,
+     "Venus": 0.02,
+     "Earth": 0.017,
+     "Mars": 0.107,
+     "Jupiter": 0.06,
+     "Saturn": 0.087,
+     "Uranus": 0.054,
+     "Neptune": 0.022
+    },
+    "survivor_a_range_au": {
+     "Mercury": [
+      0.387,
+      0.387
+     ],
+     "Venus": [
+      0.723,
+      0.723
+     ],
+     "Earth": [
+      1.0,
+      1.0
+     ],
+     "Mars": [
+      1.524,
+      1.524
+     ],
+     "Jupiter": [
+      5.201,
+      5.205
+     ],
+     "Saturn": [
+      9.513,
+      9.59
+     ],
+     "Uranus": [
+      19.112,
+      19.333
+     ],
+     "Neptune": [
+      29.849,
+      30.308
+     ]
+    }
+   },
+   "peri": {
+    "m2_suns": 1.0,
+    "a_b_au": 300.0,
+    "e_b": 0.0,
+    "years": 100000.0,
+    "start": "peri",
+    "binary_period_years": 3674.2,
+    "hw_critical_a_au": 82.2,
+    "survived": [
+     "Mercury",
+     "Venus",
+     "Earth",
+     "Mars",
+     "Jupiter",
+     "Saturn",
+     "Uranus",
+     "Neptune"
+    ],
+    "lost": {},
+    "survivor_max_e": {
+     "Mercury": 0.206,
+     "Venus": 0.021,
+     "Earth": 0.017,
+     "Mars": 0.107,
+     "Jupiter": 0.06,
+     "Saturn": 0.087,
+     "Uranus": 0.05,
+     "Neptune": 0.021
+    },
+    "survivor_a_range_au": {
+     "Mercury": [
+      0.387,
+      0.387
+     ],
+     "Venus": [
+      0.723,
+      0.723
+     ],
+     "Earth": [
+      1.0,
+      1.0
+     ],
+     "Mars": [
+      1.524,
+      1.524
+     ],
+     "Jupiter": [
+      5.201,
+      5.205
+     ],
+     "Saturn": [
+      9.514,
+      9.591
+     ],
+     "Uranus": [
+      19.116,
+      19.335
+     ],
+     "Neptune": [
+      29.826,
+      30.287
+     ]
+    }
+   }
+  }
+ },
+ "alpha_centauri_orbit": {
+  "0": {
+   "m2_suns": 0.858,
+   "a_b_au": 23.8,
+   "e_b": 0.524,
+   "years": 1000000.0,
+   "start": "0 deg",
+   "binary_period_years": 85.2,
+   "hw_critical_a_au": 2.75,
+   "survived": [
+    "Mercury",
+    "Venus",
+    "Earth",
+    "Mars"
+   ],
+   "lost": {
+    "Saturn": {
+     "year": 250,
+     "now_orbits_second_star": true
+    },
+    "Neptune": {
+     "year": 250,
+     "now_orbits_second_star": false
+    },
+    "Jupiter": {
+     "year": 500,
+     "now_orbits_second_star": true
+    },
+    "Uranus": {
+     "year": 1000,
+     "now_orbits_second_star": false
+    }
+   },
+   "survivor_max_e": {
+    "Mercury": 0.213,
+    "Venus": 0.053,
+    "Earth": 0.079,
+    "Mars": 0.118
+   },
+   "survivor_a_range_au": {
+    "Mercury": [
+     0.385,
+     0.388
+    ],
+    "Venus": [
+     0.7,
+     0.701
+    ],
+    "Earth": [
+     0.987,
+     0.989
+    ],
+    "Mars": [
+     1.53,
+     1.551
+    ]
+   }
+  },
+  "45": {
+   "m2_suns": 0.858,
+   "a_b_au": 23.8,
+   "e_b": 0.524,
+   "years": 1000000.0,
+   "start": "45 deg",
+   "binary_period_years": 85.2,
+   "hw_critical_a_au": 2.75,
+   "survived": [
+    "Mercury",
+    "Venus",
+    "Earth",
+    "Mars"
+   ],
+   "lost": {
+    "Jupiter": {
+     "year": 250,
+     "now_orbits_second_star": true
+    },
+    "Uranus": {
+     "year": 250,
+     "now_orbits_second_star": false
+    },
+    "Saturn": {
+     "year": 500,
+     "now_orbits_second_star": true
+    },
+    "Neptune": {
+     "year": 500,
+     "now_orbits_second_star": false
+    }
+   },
+   "survivor_max_e": {
+    "Mercury": 0.214,
+    "Venus": 0.065,
+    "Earth": 0.079,
+    "Mars": 0.127
+   },
+   "survivor_a_range_au": {
+    "Mercury": [
+     0.386,
+     0.389
+    ],
+    "Venus": [
+     0.723,
+     0.724
+    ],
+    "Earth": [
+     0.995,
+     0.997
+    ],
+    "Mars": [
+     1.514,
+     1.526
+    ]
+   }
+  },
+  "90": {
+   "m2_suns": 0.858,
+   "a_b_au": 23.8,
+   "e_b": 0.524,
+   "years": 1000000.0,
+   "start": "90 deg",
+   "binary_period_years": 85.2,
+   "hw_critical_a_au": 2.75,
+   "survived": [
+    "Mercury",
+    "Venus",
+    "Earth",
+    "Mars"
+   ],
+   "lost": {
+    "Uranus": {
+     "year": 250,
+     "now_orbits_second_star": true
+    },
+    "Neptune": {
+     "year": 250,
+     "now_orbits_second_star": false
+    },
+    "Jupiter": {
+     "year": 500,
+     "now_orbits_second_star": true
+    },
+    "Saturn": {
+     "year": 500,
+     "now_orbits_second_star": false
+    }
+   },
+   "survivor_max_e": {
+    "Mercury": 0.21,
+    "Venus": 0.065,
+    "Earth": 0.083,
+    "Mars": 0.113
+   },
+   "survivor_a_range_au": {
+    "Mercury": [
+     0.385,
+     0.389
+    ],
+    "Venus": [
+     0.722,
+     0.723
+    ],
+    "Earth": [
+     0.999,
+     1.004
+    ],
+    "Mars": [
+     1.502,
+     1.527
+    ]
+   }
+  },
+  "135": {
+   "m2_suns": 0.858,
+   "a_b_au": 23.8,
+   "e_b": 0.524,
+   "years": 1000000.0,
+   "start": "135 deg",
+   "binary_period_years": 85.2,
+   "hw_critical_a_au": 2.75,
+   "survived": [
+    "Mercury",
+    "Venus",
+    "Earth",
+    "Mars"
+   ],
+   "lost": {
+    "Jupiter": {
+     "year": 250,
+     "now_orbits_second_star": true
+    },
+    "Saturn": {
+     "year": 250,
+     "now_orbits_second_star": false
+    },
+    "Uranus": {
+     "year": 250,
+     "now_orbits_second_star": true
+    },
+    "Neptune": {
+     "year": 250,
+     "now_orbits_second_star": true
+    }
+   },
+   "survivor_max_e": {
+    "Mercury": 0.212,
+    "Venus": 0.059,
+    "Earth": 0.074,
+    "Mars": 0.108
+   },
+   "survivor_a_range_au": {
+    "Mercury": [
+     0.386,
+     0.389
+    ],
+    "Venus": [
+     0.723,
+     0.724
+    ],
+    "Earth": [
+     1.0,
+     1.002
+    ],
+    "Mars": [
+     1.517,
+     1.529
+    ]
+   }
+  },
+  "180": {
+   "m2_suns": 0.858,
+   "a_b_au": 23.8,
+   "e_b": 0.524,
+   "years": 1000000.0,
+   "start": "180 deg",
+   "binary_period_years": 85.2,
+   "hw_critical_a_au": 2.75,
+   "survived": [
+    "Mercury",
+    "Venus",
+    "Earth",
+    "Mars"
+   ],
+   "lost": {
+    "Saturn": {
+     "year": 250,
+     "now_orbits_second_star": false
+    },
+    "Uranus": {
+     "year": 250,
+     "now_orbits_second_star": false
+    },
+    "Neptune": {
+     "year": 250,
+     "now_orbits_second_star": true
+    },
+    "Jupiter": {
+     "year": 750,
+     "now_orbits_second_star": true
+    }
+   },
+   "survivor_max_e": {
+    "Mercury": 0.312,
+    "Venus": 0.478,
+    "Earth": 0.421,
+    "Mars": 0.454
+   },
+   "survivor_a_range_au": {
+    "Mercury": [
+     0.412,
+     0.43
+    ],
+    "Venus": [
+     0.706,
+     1.054
+    ],
+    "Earth": [
+     0.755,
+     1.006
+    ],
+    "Mars": [
+     1.435,
+     1.615
+    ]
+   }
+  },
+  "225": {
+   "m2_suns": 0.858,
+   "a_b_au": 23.8,
+   "e_b": 0.524,
+   "years": 1000000.0,
+   "start": "225 deg",
+   "binary_period_years": 85.2,
+   "hw_critical_a_au": 2.75,
+   "survived": [
+    "Mercury",
+    "Venus",
+    "Earth",
+    "Mars"
+   ],
+   "lost": {
+    "Saturn": {
+     "year": 250,
+     "now_orbits_second_star": false
+    },
+    "Uranus": {
+     "year": 250,
+     "now_orbits_second_star": true
+    },
+    "Neptune": {
+     "year": 250,
+     "now_orbits_second_star": true
+    },
+    "Jupiter": {
+     "year": 1250,
+     "now_orbits_second_star": false
+    }
+   },
+   "survivor_max_e": {
+    "Mercury": 0.211,
+    "Venus": 0.066,
+    "Earth": 0.071,
+    "Mars": 0.14
+   },
+   "survivor_a_range_au": {
+    "Mercury": [
+     0.386,
+     0.389
+    ],
+    "Venus": [
+     0.723,
+     0.724
+    ],
+    "Earth": [
+     1.003,
+     1.005
+    ],
+    "Mars": [
+     1.651,
+     1.669
+    ]
+   }
+  },
+  "270": {
+   "m2_suns": 0.858,
+   "a_b_au": 23.8,
+   "e_b": 0.524,
+   "years": 1000000.0,
+   "start": "270 deg",
+   "binary_period_years": 85.2,
+   "hw_critical_a_au": 2.75,
+   "survived": [
+    "Mercury",
+    "Venus",
+    "Earth",
+    "Mars"
+   ],
+   "lost": {
+    "Jupiter": {
+     "year": 250,
+     "now_orbits_second_star": true
+    },
+    "Saturn": {
+     "year": 250,
+     "now_orbits_second_star": false
+    },
+    "Uranus": {
+     "year": 250,
+     "now_orbits_second_star": false
+    },
+    "Neptune": {
+     "year": 1500,
+     "now_orbits_second_star": false
+    }
+   },
+   "survivor_max_e": {
+    "Mercury": 0.212,
+    "Venus": 0.062,
+    "Earth": 0.075,
+    "Mars": 0.111
+   },
+   "survivor_a_range_au": {
+    "Mercury": [
+     0.385,
+     0.389
+    ],
+    "Venus": [
+     0.723,
+     0.724
+    ],
+    "Earth": [
+     1.0,
+     1.002
+    ],
+    "Mars": [
+     1.518,
+     1.529
+    ]
+   }
+  },
+  "315": {
+   "m2_suns": 0.858,
+   "a_b_au": 23.8,
+   "e_b": 0.524,
+   "years": 1000000.0,
+   "start": "315 deg",
+   "binary_period_years": 85.2,
+   "hw_critical_a_au": 2.75,
+   "survived": [
+    "Mercury",
+    "Venus",
+    "Earth",
+    "Mars"
+   ],
+   "lost": {
+    "Uranus": {
+     "year": 250,
+     "now_orbits_second_star": false
+    },
+    "Neptune": {
+     "year": 250,
+     "now_orbits_second_star": false
+    },
+    "Jupiter": {
+     "year": 500,
+     "now_orbits_second_star": false
+    },
+    "Saturn": {
+     "year": 500,
+     "now_orbits_second_star": false
+    }
+   },
+   "survivor_max_e": {
+    "Mercury": 0.189,
+    "Venus": 0.071,
+    "Earth": 0.114,
+    "Mars": 0.235
+   },
+   "survivor_a_range_au": {
+    "Mercury": [
+     0.371,
+     0.374
+    ],
+    "Venus": [
+     0.745,
+     0.748
+    ],
+    "Earth": [
+     1.115,
+     1.126
+    ],
+    "Mars": [
+     1.615,
+     1.8
+    ]
+   }
+  },
+  "inputs": {
+   "a_au": 23.8,
+   "e": 0.524,
+   "m2_suns": 0.858
+  }
+ },
+ "brightness": {
+  "30": {
+   "magnitude": -19.35,
+   "times_full_moon": 442.3
+  },
+  "50": {
+   "magnitude": -18.25,
+   "times_full_moon": 159.2
+  },
+  "75": {
+   "magnitude": -17.36,
+   "times_full_moon": 70.8
+  },
+  "100": {
+   "magnitude": -16.74,
+   "times_full_moon": 39.8
+  },
+  "125": {
+   "magnitude": -16.26,
+   "times_full_moon": 25.5
+  },
+  "150": {
+   "magnitude": -15.86,
+   "times_full_moon": 17.7
+  },
+  "200": {
+   "magnitude": -15.23,
+   "times_full_moon": 10.0
+  },
+  "300": {
+   "magnitude": -14.35,
+   "times_full_moon": 4.4
+  }
+ }
+}
