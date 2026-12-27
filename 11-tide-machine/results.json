@@ -1,0 +1,218 @@
+{
+ "station": "The Battery, New York (NOAA 8518750)",
+ "hours_fitted_2011": 8760,
+ "build": {
+  "1": {
+   "gears": [
+    "M2"
+   ],
+   "rms_fit_2011_cm": 24.8,
+   "rms_test_2012_cm": 24.0
+  },
+  "2": {
+   "gears": [
+    "N2"
+   ],
+   "rms_fit_2011_cm": 22.0,
+   "rms_test_2012_cm": 21.4
+  },
+  "3": {
+   "gears": [
+    "S2"
+   ],
+   "rms_fit_2011_cm": 19.9,
+   "rms_test_2012_cm": 19.4
+  },
+  "5": {
+   "gears": [
+    "K1",
+    "SA"
+   ],
+   "rms_fit_2011_cm": 16.6,
+   "rms_test_2012_cm": 17.6
+  },
+  "8": {
+   "gears": [
+    "O1",
+    "K2",
+    "P1"
+   ],
+   "rms_fit_2011_cm": 15.9,
+   "rms_test_2012_cm": 16.9
+  },
+  "12": {
+   "gears": [
+    "SSA",
+    "NU2",
+    "M4",
+    "M6"
+   ],
+   "rms_fit_2011_cm": 15.4,
+   "rms_test_2012_cm": 16.7
+  },
+  "20": {
+   "gears": [
+    "MU2",
+    "L2",
+    "2N2",
+    "MS4",
+    "S1",
+    "T2",
+    "S4",
+    "MN4"
+   ],
+   "rms_fit_2011_cm": 15.0,
+   "rms_test_2012_cm": 16.4
+  },
+  "37": {
+   "gears": [
+    "Q1",
+    "M3",
+    "MK3",
+    "LAM2",
+    "2MK3",
+    "M1",
+    "J1",
+    "2Q1",
+    "OO1",
+    "RHO",
+    "R2",
+    "2SM2",
+    "M8",
+    "S6",
+    "MM",
+    "MSF",
+    "MF"
+   ],
+   "rms_fit_2011_cm": 14.6,
+   "rms_test_2012_cm": 16.6
+  }
+ },
+ "spread_2011_cm": 53.8,
+ "amplitudes_m": {
+  "M2": {
+   "mine_2011": 0.674,
+   "noaa": 0.671
+  },
+  "N2": {
+   "mine_2011": 0.162,
+   "noaa": 0.156
+  },
+  "S2": {
+   "mine_2011": 0.131,
+   "noaa": 0.128
+  },
+  "K1": {
+   "mine_2011": 0.101,
+   "noaa": 0.103
+  },
+  "SA": {
+   "mine_2011": 0.12,
+   "noaa": 0.094
+  },
+  "O1": {
+   "mine_2011": 0.049,
+   "noaa": 0.051
+  },
+  "K2": {
+   "mine_2011": 0.033,
+   "noaa": 0.036
+  },
+  "P1": {
+   "mine_2011": 0.031,
+   "noaa": 0.033
+  }
+ },
+ "sandy": {
+  "peak_observed_m": 4.26,
+  "my_prediction_then_m": 1.58,
+  "surge_m": 2.69,
+  "when_gmt": "2012-10-30T01:00",
+  "highest_2011_m": 2.87,
+  "highest_2011_gmt": "2011-08-28T13:00",
+  "peak_6min_m": 4.284,
+  "peak_6min_gmt": "2012-10-30 01:24",
+  "noaa_prediction_then_m": 1.47
+ },
+ "vs_noaa_2012_cm": {
+  "noaa_vs_observed": 17.9,
+  "mine_vs_observed": 16.6,
+  "mine_vs_noaa": 12.8
+ },
+ "short_record_test_2012_cm": {
+  "15d_5gears": 20.3,
+  "15d_7gears": 20.3,
+  "15d_7gears_K2_m": 0.025,
+  "30d_5gears": 19.7,
+  "30d_7gears": 19.4,
+  "30d_7gears_K2_m": 0.033,
+  "91d_5gears": 19.2,
+  "91d_7gears": 18.8,
+  "91d_7gears_K2_m": 0.039,
+  "182d_5gears": 17.4,
+  "182d_7gears": 17.2,
+  "182d_7gears_K2_m": 0.036,
+  "365d_5gears": 17.7,
+  "365d_7gears": 17.4,
+  "365d_7gears_K2_m": 0.033
+ },
+ "days_to_split_m": {
+  "S2_K2": 182.6,
+  "K1_P1": 182.6
+ },
+ "floor_2012_cm": {
+  "all": 16.6,
+  "slower_than_a_day": 14.4,
+  "faster": 6.2
+ },
+ "noaa_mean_offset_2012_cm": 8.7,
+ "my_mean_offset_2012_cm": -3.3,
+ "ten_years_on_2021_cm": 19.0,
+ "ten_years_on_mean_offset_cm": 1.7,
+ "ten_years_on_offset_removed_cm": 18.9,
+ "refit_2021_cm": 16.5,
+ "m2_amp_m": {
+  "2011": 0.674,
+  "2021": 0.664
+ },
+ "gear_trains": {
+  "M2": {
+   "train": "59/37 x 103/85",
+   "drift_deg_per_year": 0.02
+  },
+  "N2": {
+   "train": "53/23 x 65/79",
+   "drift_deg_per_year": 0.05
+  },
+  "S2": {
+   "train": "10/10 x 20/10",
+   "drift_deg_per_year": 0.0
+  },
+  "K1": {
+   "train": "90/89 x 118/119",
+   "drift_deg_per_year": 0.03
+  },
+  "O1": {
+   "train": "59/76 x 91/76",
+   "drift_deg_per_year": 0.05
+  }
+ },
+ "speeds_deg_per_h": {
+  "M2": 28.984104,
+  "N2": 28.43973,
+  "S2": 30.0,
+  "K1": 15.041069,
+  "SA": 0.0410686,
+  "O1": 13.943035,
+  "K2": 30.082138,
+  "P1": 14.958931
+ },
+ "spring_neap_days": 14.77,
+ "periods_h": {
+  "M2": 12.42,
+  "N2": 12.66,
+  "S2": 12.0,
+  "K1": 23.93,
+  "O1": 25.82
+ }
+}
